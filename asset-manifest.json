@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/stop-watch/static/css/main.38936a38.css",
+    "main.js": "/stop-watch/static/js/main.50858d52.js",
+    "static/js/453.3b8038bb.chunk.js": "/stop-watch/static/js/453.3b8038bb.chunk.js",
+    "index.html": "/stop-watch/index.html",
+    "main.38936a38.css.map": "/stop-watch/static/css/main.38936a38.css.map",
+    "main.50858d52.js.map": "/stop-watch/static/js/main.50858d52.js.map",
+    "453.3b8038bb.chunk.js.map": "/stop-watch/static/js/453.3b8038bb.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.38936a38.css",
+    "static/js/main.50858d52.js"
+  ]
+}
