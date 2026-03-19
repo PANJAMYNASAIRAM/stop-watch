@@ -1,3 +1,62 @@
+
+##Project Description
+
+The Stopwatch App is a simple and interactive time-tracking application built using React. It allows users to measure elapsed time with start, stop, and reset functionalities. The app updates time dynamically every second and displays it in a minutes:seconds (MM:SS) format.
+
+This project demonstrates the use of React class components, state management, and lifecycle methods to handle real-time updates efficiently.
+
+##Features
+
+⏱ Real-time stopwatch functionality
+
+▶️ Start timer
+
+⏸ Stop timer
+
+🔄 Reset timer
+
+🧠 Uses React state for dynamic updates
+
+🚫 Prevents multiple timers using button disable logic
+
+📱 Clean and responsive UI 
+
+##Technologies Used
+
+React JS (Class Components)
+
+JavaScript (ES6)
+
+HTML5
+
+CSS3 
+
+##How It Works
+
+When the user clicks Start, the timer begins counting using setInterval.
+
+The time increases every second and updates the UI dynamically.
+
+Clicking Stop pauses the timer without resetting the time.
+
+Clicking Reset stops the timer and sets the time back to 00:00.
+
+The Start button is disabled while the timer is running to prevent multiple intervals. 
+
+
+##Installation Steps
+
+1. Clone the repository git clone https://github.com/PANJAMYNASAIRAM/stop-watch.git
+2. Go to project folder "cd stop-watch"
+3. Install dependencies "npm install"
+4. Start the project "npm start"
+
+##Live Demo
+
+https://PANJAMYNASAIRAM.github.io/stop-watch 
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
